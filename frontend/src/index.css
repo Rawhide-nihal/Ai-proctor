@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-[#F5F5F7] text-[#1D1D1F] font-sans antialiased;
+}
+
+.apple-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-[0_8px_30px_rgb(0,0,0,0.04)] rounded-2xl;
+}
+
+.apple-input {
+  @apply bg-[#F5F5F7] border-none rounded-xl p-4 focus:ring-2 focus:ring-blue-500 outline-none transition-all;
+}
+
+.apple-button {
+  @apply bg-[#0071E3] text-white px-6 py-3 rounded-full font-medium hover:bg-[#0077ED] transition-all active:scale-95 shadow-lg shadow-blue-500/20;
+}

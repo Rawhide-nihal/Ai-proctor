@@ -1,0 +1,8 @@
+venv/ 
+*.pt 
+__pycache__/ 
+*.pyc 
+echo venv/ > .gitignore
+echo *.pt >> .gitignore
+echo __pycache__/ >> .gitignore
+echo .env >> .gitignore
